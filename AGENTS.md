@@ -11,6 +11,12 @@
 - Adding a dependency: Research well-maintained options and confirm fit with the user before adding.
 - Starting to code: Don't start building until asked to.
 
+## Releases
+
+- Release only from `main`. This includes internal and external TestFlight builds, App Store submissions, and production deployments.
+- Fetch `origin/main` and confirm the intended changes have landed. Build from a fresh, clean checkout of that exact commit and record its SHA with the artifact. Never ship local edits or reuse a pre-merge build, even after the PR merges.
+- Before any upload, re-export, promotion, or deployment, verify the artifact came from that clean `main` build. If you cannot verify it, stop and rebuild from `main`.
+
 ## Code Quality
 
 - Writing code: Write idiomatic, simple, maintainable code consistent with surrounding code. Optimize for the simplest, most intuitive solution.
